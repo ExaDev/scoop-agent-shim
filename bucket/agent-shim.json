@@ -1,16 +1,16 @@
 {
-    "version": "14.16.0",
+    "version": "14.16.1",
     "description": "Profile manager and launcher for Claude Code with per-directory sharing rules",
     "homepage": "https://github.com/ExaDev/agent-shim",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ExaDev/agent-shim/releases/download/v14.16.0/agent-shim-windows-x64.zip",
-            "hash": "cc7af3f1094cab64d92413e13a8283dfbd9aaafe209fb4d8b2fa4a8355054496"
+            "url": "https://github.com/ExaDev/agent-shim/releases/download/v14.16.1/agent-shim-windows-x64.zip",
+            "hash": "f56f16736b41f8d412a81836a3dcbb163080362b0e6284449040ae4ff3bbe70f"
         },
         "arm64": {
-            "url": "https://github.com/ExaDev/agent-shim/releases/download/v14.16.0/agent-shim-windows-arm64.zip",
-            "hash": "51fbb35fd37b4499c4e489fce6b73fb3aa568701797e3fba184b64f13b6ea6a8"
+            "url": "https://github.com/ExaDev/agent-shim/releases/download/v14.16.1/agent-shim-windows-arm64.zip",
+            "hash": "910e111ba380b86db813012ebaabf98e1ba7e946eed8da4dcb05c80055dddbcd"
         }
     },
     "bin": [

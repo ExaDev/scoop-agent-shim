@@ -1,16 +1,16 @@
 {
-  "version": "14.30.2",
+  "version": "14.30.3",
   "description": "Renamed to agent-shim; this manifest is kept so existing claude-use installs keep updating. Profile manager and launcher for Claude Code with per-directory sharing rules",
   "homepage": "https://github.com/ExaDev/agent-shim",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ExaDev/agent-shim/releases/download/v14.30.2/agent-shim-windows-x64.zip",
-      "hash": "a2302a2412585b48aeec8d3554b47ab2bf7499c39117a28dd3b4ffadae04778e"
+      "url": "https://github.com/ExaDev/agent-shim/releases/download/v14.30.3/agent-shim-windows-x64.zip",
+      "hash": "168ddd7d2271b9869b0158e8cd04c65776f697dde6b61771c297d6955ecf28df"
     },
     "arm64": {
-      "url": "https://github.com/ExaDev/agent-shim/releases/download/v14.30.2/agent-shim-windows-arm64.zip",
-      "hash": "915aa820b5857fb713b2e7cc9a98e31ac362582e05a4352a8670ce369c96ae52"
+      "url": "https://github.com/ExaDev/agent-shim/releases/download/v14.30.3/agent-shim-windows-arm64.zip",
+      "hash": "e51a8c0861c140f1ac6de817603052a99629eaf52640fc13b2ba5e1f6eca62a3"
     }
   },
   "bin": [
